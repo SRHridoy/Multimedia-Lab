@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0b0c10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* গেমের মূল বক্স ও মেইন গেটের ব্যাকগ্রাউন্ড ছবি */
+#game-container {
+    position: relative;
+    width: 900px;
+    height: 600px;
+    background-image: url('hstu-main-gate.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.9);
+    overflow: hidden;
+}
+
+/* p5.js ক্যানভাস */
+canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+/* লোগোটি ক্যানভাসের ওপরে সঠিকভাবে পজিশন করা */
+#hstu-logo {
+    position: absolute;
+    top: 8px;
+    left: 15px;
+    width: 55px;
+    height: auto;
+    z-index: 10; /* ক্যানভাস ও হেডারের ওপরে দেখাবে */
+    filter: drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.6));
+}

@@ -1,0 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #05050a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* ক্যানভাসের চারপাশের সুন্দর শ্যাডো */
+canvas {
+    display: block;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.9);
+    border-radius: 12px;
+}

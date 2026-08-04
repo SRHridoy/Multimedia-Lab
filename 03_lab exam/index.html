@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rocket Launch</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="p5.min.js"></script>
+</head>
+<body>
+  <div id="layout">
+    <div id="panel">
+      <h3>Rocket Controls</h3>
+      <button id="btnLaunch">Launch / Space</button>
+      <button id="btnReset">Reset (R)</button>
+
+      <label>Color</label>
+      <select id="selColor">
+        <option value="#e2e8f0">White</option>
+        <option value="#ef4444">Red</option>
+        <option value="#3b82f6">Blue</option>
+        <option value="#22c55e">Green</option>
+        <option value="#facc15">Yellow</option>
+      </select>
+
+      <label>Shape</label>
+      <select id="selShape">
+        <option value="classic">Classic</option>
+        <option value="slim">Slim</option>
+        <option value="wide">Wide</option>
+      </select>
+
+      <label>Thrust: <span id="lblThrust">8</span></label>
+      <input type="range" id="rngThrust" min="2" max="14" step="0.5" value="8">
+
+      <div class="hint">
+        Space = Launch &middot; R = Reset<br>
+        &larr; &rarr; = Rotate &middot; Mouse = Aim
+      </div>
+    </div>
+    <div id="canvasHost"></div>
+  </div>
+  <script src="sketch.js"></script>
+</body>
+</html>
